@@ -7,14 +7,11 @@ Cash Grab
 Action Game
 
 # Source
-Coded from scratch based on the game details at:
-https://rosettacode.org/wiki/Flipping_bits_game
+Davy Mitchell  2026
 
 # Controls
 
-Left (?) Joystick
-
-Davy Mitchell August-October 2024
+Right Joystick
 
 # GitHub
 https://github.com/daftspaniel/RetroCornerRedux/tree/main/Dragon/Originals/CashGrab
